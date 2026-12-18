@@ -103,6 +103,7 @@ O repositório público apresenta a documentação e as decisões técnicas do p
 
 ## Arquitetura do sistema
 
+```mermaid
 flowchart TD
     A[Cliente / Aplicação] --> B[API REST]
     B --> C[Spring Security + JWT]
@@ -115,3 +116,4 @@ flowchart TD
 
     E -.-> I[Regras de negócio]
     E -.-> J[Isolamento por oficina]
+```
