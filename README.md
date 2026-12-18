@@ -72,3 +72,19 @@ O repositório público apresenta a documentação e as decisões técnicas do p
 **Desenvolvedor:** Magno Furtado Nóbrega
 
 [GitHub](https://github.com/magnofnobrega) · [LinkedIn](https://linkedin.com/in/magnofnobrega)
+
+## Arquitetura do sistema
+
+```mermaid
+flowchart TD
+    A[Cliente / Aplicação] --> B[API REST]
+    B --> C[Spring Security + JWT]
+    C --> D[Controllers]
+    D --> E[Services]
+    E --> F[Repositories]
+    F --> G[(PostgreSQL)]
+
+    H[Flyway] --> G
+
+    E -.-> I[Regras de negócio]
+    E -.-> J[Isolamento por oficina]
