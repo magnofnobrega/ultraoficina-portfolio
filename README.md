@@ -33,6 +33,34 @@ O projeto está sendo desenvolvido com Java e Spring Boot, utilizando uma arquit
 - Validação de dados e regras de negócio.
 - Ativação e desativação de registros.
 
+## Documentação da API — Swagger
+
+A API REST possui documentação interativa baseada em OpenAPI 3.1, organizada por módulos de negócio.
+
+### Visão geral
+
+![Visão geral da API](imagens/swagger-visao-geral.png)
+
+### Clientes
+
+![Endpoints de clientes](imagens/swagger-clientes.png)
+
+### Oficinas
+
+![Endpoints de oficinas](imagens/swagger-oficinas.png)
+
+### Serviços
+
+![Endpoints de serviços](imagens/swagger-servicos.png)
+
+### Usuários
+
+![Endpoints de usuários](imagens/swagger-usuarios.png)
+
+### Veículos
+
+![Endpoints de veículos](imagens/swagger-veiculo.png)
+
 ## Arquitetura e segurança
 
 O backend utiliza separação de responsabilidades entre Controllers, Services, Repositories, Entities e DTOs.
