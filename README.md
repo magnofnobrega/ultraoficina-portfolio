@@ -112,7 +112,7 @@ flowchart TD
     E --> F[Repositories]
     F --> G[(PostgreSQL)]
 
-    H[Flyway] --> G
+    H[Flyway] --> G```
 
     E -.-> I[Regras de negócio]
-    E -.-> J[Isolamento por oficina]
+    E -.-> J[Isolamento por oficina
