@@ -91,6 +91,12 @@ O projeto possui testes unitários e de integração utilizando JUnit 5, Spring 
 - 0 erros.
 - Build concluído com sucesso.
 
+## Evidências dos testes automatizados
+
+Execução da suíte de testes utilizando Maven:
+
+![Resultado dos testes](imagens/testes-maven.png)
+
 ## Sobre o projeto
 
 Este é um projeto próprio de desenvolvimento de software, criado para aplicar conhecimentos de engenharia de backend, desenvolvimento de APIs REST, persistência de dados, segurança e testes automatizados.
