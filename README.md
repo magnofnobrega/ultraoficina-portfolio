@@ -1,2 +1,74 @@
-# ultraoficina-portfolio
-Apresentação técnica do UltraOficina — sistema de gestão para oficinas mecânicas desenvolvido com Java e Spring Boot.
+# UltraOficina — Backend
+
+**Sistema de gestão para oficinas mecânicas | Projeto de portfólio**
+
+O UltraOficina é um sistema backend desenvolvido para apoiar a gestão de oficinas mecânicas, com foco em organização, segurança, controle de acesso e isolamento de dados entre empresas.
+
+O projeto está sendo desenvolvido com Java e Spring Boot, utilizando uma arquitetura em camadas e uma API REST.
+
+## Tecnologias utilizadas
+
+- Java 21
+- Spring Boot
+- Spring Data JPA / Hibernate
+- Spring Security
+- JWT
+- PostgreSQL
+- Flyway
+- Maven
+- JUnit 5
+- Mockito
+- MockMvc
+- Swagger / OpenAPI
+
+## Funcionalidades implementadas
+
+- Cadastro e gerenciamento de oficinas.
+- Autenticação e geração de tokens JWT.
+- Gerenciamento de usuários e perfis de acesso.
+- Cadastro e gerenciamento de clientes.
+- Cadastro e gerenciamento de veículos.
+- Cadastro e gerenciamento de serviços.
+- Operações com paginação.
+- Validação de dados e regras de negócio.
+- Ativação e desativação de registros.
+
+## Arquitetura e segurança
+
+O backend utiliza separação de responsabilidades entre Controllers, Services, Repositories, Entities e DTOs.
+
+A segurança é implementada com Spring Security e JWT, com os seguintes perfis:
+
+- SUPER_ADMIN
+- ADMIN
+- GERENTE
+- FUNCIONARIO
+
+O sistema utiliza isolamento multiempresa (*multi-tenancy*), garantindo que as operações de gestão consultem e manipulem os dados dentro do contexto da oficina correspondente.
+
+## Banco de dados
+
+- PostgreSQL como banco relacional.
+- Flyway para versionamento e execução de migrations.
+- Hibernate com `ddl-auto: validate` para validação do mapeamento das entidades.
+
+## Testes automatizados
+
+O projeto possui testes unitários e de integração utilizando JUnit 5, Spring Boot Test e MockMvc.
+
+**Última execução registrada em 18/12/2026:**
+
+- 176 testes executados.
+- 0 falhas.
+- 0 erros.
+- Build concluído com sucesso.
+
+## Sobre o projeto
+
+Este é um projeto próprio de desenvolvimento de software, criado para aplicar conhecimentos de engenharia de backend, desenvolvimento de APIs REST, persistência de dados, segurança e testes automatizados.
+
+O repositório público apresenta a documentação e as decisões técnicas do projeto. O código-fonte permanece em repositório privado.
+
+**Desenvolvedor:** Magno Furtado Nóbrega
+
+[GitHub](https://github.com/magnofnobrega) · [LinkedIn](https://linkedin.com/in/magnofnobrega)
